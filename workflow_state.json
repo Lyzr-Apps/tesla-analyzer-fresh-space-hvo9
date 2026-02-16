@@ -1,0 +1,25 @@
+{
+  "manager_agent": {
+    "name": "Tesla Analysis Coordinator",
+    "agent_id": "6992b2b8d0ddbd5a741fa5e9",
+    "type": "manager"
+  },
+  "sub_agents": [
+    {
+      "name": "Market Research Agent",
+      "agent_id": "6992b28924b4dbaf00eee56e",
+      "type": "sub_agent"
+    },
+    {
+      "name": "Email Delivery Agent",
+      "agent_id": "6992b2a394a015022ed7ef98",
+      "type": "sub_agent"
+    }
+  ],
+  "schedule": {
+    "schedule_id": "6992b2c8399dfadeac377042",
+    "agent_id": "6992b2b8d0ddbd5a741fa5e9",
+    "cron_expression": "30 8 * * *",
+    "timezone": "America/New_York"
+  }
+}
